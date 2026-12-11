@@ -2,13 +2,13 @@
 
 الصفحة الشخصية لعبد الرحمن خميس (BurnMyWallet).
 
-مهندس برمجيات ومحاسب. أبني أنظمة مخازن ومبيعات، وأشتغل على تقارير مالية وشيتات مطابقة لنظام ERP.
+مهندس برمجيات. أبني أنظمة مخازن ومبيعات، وأشتغل على أنظمة مالية وتقارير وشيتات مطابقة لنظام ERP.
 
 ---
 
 Personal page of Abdelrahman Khamis (BurnMyWallet).
 
-Software engineer and accountant. I build inventory and sales systems, and work on financial reporting and sheets reconciled against an ERP system.
+Software engineer. I build inventory and sales systems, and work on financial systems, reporting and sheets reconciled against an ERP.
 
 ## الملفات · Files
 
