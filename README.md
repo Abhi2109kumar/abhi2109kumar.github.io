@@ -2,7 +2,7 @@
 
 # Abdelrahman Khamis
 
-**Software engineer** — inventory and sales systems, financial reporting, ERP reconciliation
+**Software engineer** · inventory and sales systems, and financial reporting
 
 [Live site](https://burnmywallet.github.io/) · [GitHub](https://github.com/burnmywallet) · [Email](mailto:ujarangel@gmail.com) · [WhatsApp](https://wa.me/201286187173)
 
@@ -34,11 +34,11 @@
 
 - **Hero** — الاسم والدور، وثلاثة أرقام مقاسة على كود Logistox.
 - **About** — طريقة الشغل في ثلاث نقاط.
-- **Services** — ست خدمات مبنية على أنظمة اشتغلت فعلاً.
-- **Work** — أربع دراسات حالة تفاعلية للأنظمة الأساسية (Logistox، Stock-Movement، Dar Analytics، نظام الشيتات المالية) بهدف ومكوّنات وأرقام، مع فلتر حسب المنصة.
+- **Specialties** — تلات كروت: ويب وديسكتوب وأندرويد، والمنشور منهم ويب.
+- **Work** — تلات دراسات حالة تفاعلية للأنظمة الأساسية (Logistox، Stock-Movement، Dar Analytics) بهدف ومكوّنات وأرقام، مع فلتر حسب المنصة.
 - **Numbers** — عدّادات متحركة بتظهر أول ما القسم يدخل الشاشة.
 - **Skills** — ثلاث مجموعات: برمجة، أنظمة وبيانات، أنظمة مالية وتقارير.
-- **Path** — الأنظمة بالترتيب، من غير أسماء شركات أو مدد خبرة.
+- **Path** — الأنظمة اللي بنيتها، بترتيب بنائها.
 - **Contact** — فورم بيفتح برنامج الإيميل بالرسالة جاهزة، مع واتساب وإيميل وجيت هب.
 
 ## التشغيل محليًا
@@ -101,11 +101,11 @@ A static personal site for Abdelrahman Khamis. One interface in Arabic and Engli
 
 - **Hero** — name, role, and three figures measured on the Logistox code.
 - **About** — how I work, in three points.
-- **Services** — six services built on systems that actually ran.
-- **Work** — four interactive case studies for the core systems (Logistox, Stock-Movement, Dar Analytics, the financial sheets system) with objective, scope and numbers, plus a platform filter.
+- **Specialties** — three cards: web, desktop and Android; the published work among them is web.
+- **Work** — three interactive case studies for the core systems (Logistox, Stock-Movement, Dar Analytics) with objective, scope and numbers, plus a platform filter.
 - **Numbers** — counters that animate when the section enters the viewport.
 - **Skills** — three groups: engineering, systems and data, financial systems and reporting.
-- **Path** — the systems in order, without company names or invented years.
+- **Path** — the systems I built, in the order I built them.
 - **Contact** — a form that opens your email app with the message ready, plus WhatsApp, email and GitHub.
 
 ## Run locally
