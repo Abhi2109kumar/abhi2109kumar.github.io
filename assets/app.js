@@ -5,8 +5,9 @@
  */
 var CONTACT = {
   github: "https://github.com/burnmywallet",
-  email: "",
-  whatsapp: "",
+  email: "ujarangel@gmail.com",
+  whatsapp: "201286187173",
+  whatsappDisplay: "+20 128 618 7173",
   linkedin: ""
 };
 
@@ -37,7 +38,7 @@ var CONTACT = {
     var entries = [];
     if (CONTACT.github) entries.push({ label: L.github, value: CONTACT.github.replace(/^https?:\/\//, ""), href: CONTACT.github });
     if (CONTACT.email) entries.push({ label: L.email, value: CONTACT.email, href: "mailto:" + CONTACT.email });
-    if (CONTACT.whatsapp) entries.push({ label: L.whatsapp, value: CONTACT.whatsapp, href: "https://wa.me/" + CONTACT.whatsapp.replace(/\D/g, "") });
+    if (CONTACT.whatsapp) entries.push({ label: L.whatsapp, value: CONTACT.whatsappDisplay || CONTACT.whatsapp, href: "https://wa.me/" + CONTACT.whatsapp.replace(/\D/g, "") });
     if (CONTACT.linkedin) entries.push({ label: L.linkedin, value: CONTACT.linkedin.replace(/^https?:\/\//, ""), href: CONTACT.linkedin });
 
     entries.forEach(function (item) {
