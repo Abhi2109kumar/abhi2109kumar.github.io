@@ -226,10 +226,10 @@ html[lang="en"] .ar-only { display: none !important; }
 }
 .langs span { display: block; height: 100%; }
 .langs .l0 { background: #0F766E; }
-.langs .l1 { background: #3E9C93; }
-.langs .l2 { background: #7FBDB6; }
-.langs .l3 { background: #B45309; }
-.langs .l4 { background: #D9C7B2; }
+.langs .l1 { background: #2E9086; }
+.langs .l2 { background: #6BB3AA; }
+.langs .l3 { background: #A9CFC9; }
+.langs .l4 { background: #D3E3DF; }
 
 /* skills */
 .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
