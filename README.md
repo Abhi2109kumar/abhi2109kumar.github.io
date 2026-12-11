@@ -35,7 +35,7 @@
 - **Hero** — الاسم والدور، وثلاثة أرقام مقاسة على كود Logistox.
 - **About** — طريقة الشغل في ثلاث نقاط.
 - **Services** — ست خدمات مبنية على أنظمة اشتغلت فعلاً.
-- **Work** — ثلاث دراسات حالة تفاعلية للأنظمة الأساسية (Logistox، Dar Analytics، نظام الشيتات المالية) بهدف ومكوّنات وأرقام.
+- **Work** — أربع دراسات حالة تفاعلية للأنظمة الأساسية (Logistox، Stock-Movement، Dar Analytics، نظام الشيتات المالية) بهدف ومكوّنات وأرقام، مع فلتر حسب المنصة.
 - **Numbers** — عدّادات متحركة بتظهر أول ما القسم يدخل الشاشة.
 - **Skills** — ثلاث مجموعات: برمجة، أنظمة وبيانات، أنظمة مالية وتقارير.
 - **Path** — الأنظمة بالترتيب، من غير أسماء شركات أو مدد خبرة.
@@ -102,7 +102,7 @@ A static personal site for Abdelrahman Khamis. One interface in Arabic and Engli
 - **Hero** — name, role, and three figures measured on the Logistox code.
 - **About** — how I work, in three points.
 - **Services** — six services built on systems that actually ran.
-- **Work** — three interactive case studies for the core systems (Logistox, Dar Analytics, the financial sheets system) with objective, scope and numbers.
+- **Work** — four interactive case studies for the core systems (Logistox, Stock-Movement, Dar Analytics, the financial sheets system) with objective, scope and numbers, plus a platform filter.
 - **Numbers** — counters that animate when the section enters the viewport.
 - **Skills** — three groups: engineering, systems and data, financial systems and reporting.
 - **Path** — the systems in order, without company names or invented years.
