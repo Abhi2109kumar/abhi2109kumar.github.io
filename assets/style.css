@@ -111,7 +111,10 @@ section[id] { scroll-margin-top: 96px; }
   font-size: 13.5px;
   font-weight: 600;
   color: var(--ink);
-  padding-block: 6px;
+  padding-block: 10px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
 }
 .nav a:active { color: var(--accent); }
 
