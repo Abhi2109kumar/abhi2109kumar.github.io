@@ -30,16 +30,18 @@
 - **Framer Motion** — ظهور الأقسام، تبديل المشاريع، عدّادات الأرقام، وقائمة الثيمات.
 - **GitHub Pages** — استضافة مجانية من الفرع `main`، بدون سيرفر ولا قاعدة بيانات.
 
-## اللي في الموقع
+## الصفحات
 
-- **Hero** — الاسم والدور، وثلاثة أرقام مقاسة على كود Logistox.
-- **About** — طريقة الشغل في ثلاث نقاط.
-- **Specialties** — تلات كروت: ويب وديسكتوب وأندرويد، والمنشور منهم ويب.
-- **Work** — تلات دراسات حالة تفاعلية للأنظمة الأساسية (Logistox، Stock-Movement، Dar Analytics) بهدف ومكوّنات وأرقام، مع فلتر حسب المنصة.
-- **Numbers** — عدّادات متحركة بتظهر أول ما القسم يدخل الشاشة.
-- **Skills** — ثلاث مجموعات: برمجة، أنظمة وبيانات، أنظمة مالية وتقارير.
-- **Path** — الأنظمة اللي بنيتها، بترتيب بنائها.
-- **Contact** — فورم بيفتح برنامج الإيميل بالرسالة جاهزة، مع واتساب وإيميل وجيت هب.
+الموقع مش صفحة واحدة: كل قسم صفحة مستقلة بلينك واسم ووصف خاص بيها.
+
+- `/` **الرئيسية** — الهيرو، والتخصصات الثلاثة، وأعمال منشورة، وأرقام من الكود، ودعوة للتواصل.
+- `/work/` **المشاريع** — فلتر حسب المنصة، وبطاقة لكل نظام فيها هدفه وأرقامه.
+- `/work/logistox/` · `/work/stock-movement/` · `/work/dar-analytics/` — صفحة لكل نظام: الهدف، والإسهام، والمميزات، والأرقام.
+- `/stack/` **التقنيات والأرقام** — المهارات والأرقام المقاسة على الكود.
+- `/about/` **نبذة** — طريقة العمل، والأنظمة بترتيب بنائها.
+- `/contact/` **تواصل** — واتساب، وبريد إلكتروني، ونموذج يفتح برنامج البريد.
+
+كل صفحة بتتولد كملف `index.html` مستقل في `dist`، فالدخول المباشر للرابط والريفريش بيشتغلوا على GitHub Pages من غير سيرفر. و`404.html` بيرجّع الزائر لصفحة داخل الموقع، و`sitemap.xml` فيه كل اللينكات.
 
 ## التشغيل محليًا
 
@@ -97,16 +99,18 @@ A static personal site for Abdelrahman Khamis. One interface in Arabic and Engli
 - **Framer Motion** — section reveals, project switching, number counters and the theme menu.
 - **GitHub Pages** — free hosting from `main`, no server and no database.
 
-## What is on the site
+## Pages
 
-- **Hero** — name, role, and three figures measured on the Logistox code.
-- **About** — how I work, in three points.
-- **Specialties** — three cards: web, desktop and Android; the published work among them is web.
-- **Work** — three interactive case studies for the core systems (Logistox, Stock-Movement, Dar Analytics) with objective, scope and numbers, plus a platform filter.
-- **Numbers** — counters that animate when the section enters the viewport.
-- **Skills** — three groups: engineering, systems and data, financial systems and reporting.
-- **Path** — the systems I built, in the order I built them.
-- **Contact** — a form that opens your email app with the message ready, plus WhatsApp, email and GitHub.
+The site is not one long page: every section has its own URL, title and description.
+
+- `/` **Home** — hero, the three specialties, published work, figures from the code, and a contact prompt.
+- `/work/` **Work** — a platform filter and one card per system with its objective and figures.
+- `/work/logistox/` · `/work/stock-movement/` · `/work/dar-analytics/` — one page per system: objective, contribution, features and numbers.
+- `/stack/` **Stack and numbers** — skills and the figures measured on the code.
+- `/about/` **About** — how I work, and the systems in the order I built them.
+- `/contact/` **Contact** — WhatsApp, email, and a form that opens your mail app.
+
+Each page is written as its own `index.html` in `dist`, so a direct visit or a refresh works on GitHub Pages with no server. `404.html` sends visitors back into the site, and `sitemap.xml` lists every URL.
 
 ## Run locally
 
