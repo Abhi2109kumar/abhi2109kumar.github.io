@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#0B1220"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="#4D8DFF" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="32" y="41.5" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="0.5" fill="#EAF0FA" text-anchor="middle">BW</text>
+</svg>
