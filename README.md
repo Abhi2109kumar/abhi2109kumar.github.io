@@ -34,11 +34,11 @@
 
 الموقع مش صفحة واحدة: كل قسم صفحة مستقلة بلينك واسم ووصف خاص بيها.
 
-- `/` **الرئيسية** — الهيرو، والتخصصات الثلاثة، وأعمال منشورة، وأرقام من الكود، ودعوة للتواصل.
+- `/` **الرئيسية** — الهيرو، وقائمة الأنظمة الثلاثة بروابط صفحاتها، ودعوة للتواصل.
 - `/work/` **المشاريع** — فلتر حسب المنصة، وبطاقة لكل نظام فيها هدفه وأرقامه.
 - `/work/logistox/` · `/work/stock-movement/` · `/work/dar-analytics/` — صفحة لكل نظام: الهدف، والإسهام، والمميزات، والأرقام.
 - `/stack/` **التقنيات والأرقام** — المهارات والأرقام المقاسة على الكود.
-- `/about/` **نبذة** — طريقة العمل، والأنظمة بترتيب بنائها.
+- `/about/` **نبذة** — طريقة العمل، والتخصصات الثلاثة، والأنظمة بترتيب بنائها.
 - `/contact/` **تواصل** — واتساب، وبريد إلكتروني، ونموذج يفتح برنامج البريد.
 
 كل صفحة بتتولد كملف `index.html` مستقل في `dist`، فالدخول المباشر للرابط والريفريش بيشتغلوا على GitHub Pages من غير سيرفر. و`404.html` بيرجّع الزائر لصفحة داخل الموقع، و`sitemap.xml` فيه كل اللينكات.
@@ -103,11 +103,11 @@ A static personal site for Abdelrahman Khamis. One interface in Arabic and Engli
 
 The site is not one long page: every section has its own URL, title and description.
 
-- `/` **Home** — hero, the three specialties, published work, figures from the code, and a contact prompt.
+- `/` **Home** — hero, the three systems as links to their pages, and a contact prompt.
 - `/work/` **Work** — a platform filter and one card per system with its objective and figures.
 - `/work/logistox/` · `/work/stock-movement/` · `/work/dar-analytics/` — one page per system: objective, contribution, features and numbers.
 - `/stack/` **Stack and numbers** — skills and the figures measured on the code.
-- `/about/` **About** — how I work, and the systems in the order I built them.
+- `/about/` **About** — how I work, the three specialties, and the systems in the order I built them.
 - `/contact/` **Contact** — WhatsApp, email, and a form that opens your mail app.
 
 Each page is written as its own `index.html` in `dist`, so a direct visit or a refresh works on GitHub Pages with no server. `404.html` sends visitors back into the site, and `sitemap.xml` lists every URL.
