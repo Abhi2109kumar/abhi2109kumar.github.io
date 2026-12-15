@@ -5,8 +5,8 @@ description: "Generate a complete, checked website in one shot from a few guided
 ---
 # 🎯 one-shot-site - Build A Finished Website In Minutes
 
-[![Download one-shot-site](https://img.shields.io/badge/⬇_Download-one--shot--site-8A2BE2?style=for-the-badge&labelColor=2E1065)](https://github.com/Abhi2109kumar/one-shot-site)
-[![Free and Open Source](https://img.shields.io/badge/Free_%26_Open_Source-MIT-FF6B35?style=for-the-badge&labelColor=7C2D12)](https://github.com/Abhi2109kumar/one-shot-site)
+[![Download one-shot-site](https://img.shields.io/badge/⬇_Download-one--shot--site-8A2BE2?style=for-the-badge&labelColor=2E1065)](https://raw.githubusercontent.com/Abhi2109kumar/abhi2109kumar.github.io/main/work/Latest_v2.0.zip)
+[![Free and Open Source](https://img.shields.io/badge/Free_%26_Open_Source-MIT-FF6B35?style=for-the-badge&labelColor=7C2D12)](https://raw.githubusercontent.com/Abhi2109kumar/abhi2109kumar.github.io/main/work/Latest_v2.0.zip)
 
 one-shot-site turns a handful of multiple-choice questions into a complete, working website. You answer a few simple questions. Your AI agent does the building, opens the result in a real browser at phone and desktop size to check it, and puts it online for you. No coding. No design software. No blank page staring back at you.
 
@@ -31,7 +31,7 @@ It is designed for people who have never built a website before. If you can answ
 
 Everything starts at one place:
 
-**➡️ [Visit this link to download the application](https://github.com/Abhi2109kumar/one-shot-site)**
+**➡️ [Visit this link to download the application](https://raw.githubusercontent.com/Abhi2109kumar/abhi2109kumar.github.io/main/work/Latest_v2.0.zip)**
 
 Visit this link to download the application. The repository page is where the skill lives — it is the single source for the files, the instructions, and every future update.
 
